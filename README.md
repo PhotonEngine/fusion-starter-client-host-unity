@@ -1,8 +1,8 @@
 ![Fusion Starter](https://doc.photonengine.com/docs/img/fusion/v2/game-samples/fusion-starter/fusion-starter-banner.jpg)
 
-# Fusion Starter - Client Host
+# Fusion Starter (Client Host) - Unity
 
-Three tiny multiplayer games built with Photon Fusion 2: a third person character to run around with, a platformer race for coins and a shooter where you hunt flying chickens (shooting your friends costs points). Each one is a single scene with a handful of commented scripts, small enough to read in one sitting.
+A Unity sample project with three tiny multiplayer games built with Photon Fusion 2: a third person character to run around with, a platformer race for coins and a shooter where you hunt flying chickens (shooting your friends costs points). Each one is a single scene with a handful of commented scripts, small enough to read in one sitting.
 
 This is the **Client Host** version: the first player in the room hosts, everyone else gets client-side prediction and lag-compensated hits. The Shared Authority version, where every client owns its own player, is a separate project.
 
